@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="app">
+    <body>
+      <trans-unit id="greet">
+        <source>Hello, <x id="1"/>!</source>
+        <target state="translated">Hallo, <x id="1"/>!</target>
+        <note>Shown on the home page</note>
+      </trans-unit>
+      <trans-unit id="save">
+        <source>Save</source>
+        <target state="final">Speichern</target>
+      </trans-unit>
+      <trans-unit id="delete">
+        <source>Delete <ph id="2"/> permanently</source>
+        <target state="needs-translation"/>
+      </trans-unit>
+      <trans-unit id="cancel">
+        <source>Cancel</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

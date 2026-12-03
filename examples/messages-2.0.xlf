@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="de">
+  <file id="app">
+    <unit id="menu.file.open">
+      <notes>
+        <note>File menu entry</note>
+      </notes>
+      <segment state="translated">
+        <source>Open <ph id="1"/></source>
+        <target><ph id="1"/> öffnen</target>
+      </segment>
+    </unit>
+    <unit id="menu.file.close">
+      <segment state="final">
+        <source>Close</source>
+        <target>Schließen</target>
+      </segment>
+    </unit>
+    <unit id="menu.help">
+      <segment state="initial">
+        <source>Help</source>
+      </segment>
+    </unit>
+  </file>
+</xliff>
